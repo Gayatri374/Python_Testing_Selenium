@@ -1,0 +1,17 @@
+import time
+
+from selenium import webdriver
+from selenium.webdriver import ActionChains
+from selenium.webdriver.common.by import By
+
+driver=webdriver.Chrome()
+driver.get('https://demo.guru99.com/test/simple_context_menu.html')
+driver.maximize_window()
+
+dblclck=driver.find_element(By.XPATH,"//button[normalize-space()='Double-Click Me To See Alert']")
+
+dbl=ActionChains(driver)
+dbl.double_click(dblclck).perform()
+
+
+time.sleep(5)
