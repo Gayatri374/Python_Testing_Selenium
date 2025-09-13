@@ -12,6 +12,7 @@ driver.find_element(By.XPATH,"//button[normalize-space()='Click for JS Prompt']"
 alertwindow=driver.switch_to.alert
 print(alertwindow.text)
 alertwindow.send_keys('welcome')
+time.sleep(3)
 # alertwindow.accept() # close alert window by using OK button
 alertwindow.dismiss() # close alert window by using Cancel button
 time.sleep(5)

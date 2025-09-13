@@ -20,4 +20,3 @@ def pytest_addoption(parser):  #This will get value from CLI
 def browser (request):  #This will return the Browser value to setup method
     return request.config.getoption("--browser")
 
-    ]

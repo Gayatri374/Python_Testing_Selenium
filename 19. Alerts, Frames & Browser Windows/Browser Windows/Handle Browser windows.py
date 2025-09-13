@@ -5,12 +5,13 @@ from selenium.webdriver.common.by import By
 
 driver=webdriver.Chrome()
 driver.implicitly_wait(5)
-driver.get('https://opensource-demo.orangehrmlive.com/')
+driver.get('https://opensource-demo.orangehrmlive.com/web/index.php/auth/login')
 driver.maximize_window()
-# winid=driver.current_window_handle
-# print(winid)
+winid=driver.current_window_handle
+print(winid)
 
-driver.find_element(By.LINK_TEXT,'OrangeHRM, Inc').click()
+time.sleep(5)
+driver.find_element(By.XPATH,"//a[normalize-space()='OrangeHRM, Inc']").click()
 winids=driver.window_handles
 
 parent=winids[0]
@@ -19,12 +20,11 @@ print(parent,child)
 
 driver.switch_to.window(child)
 print(driver.title)
-
-driver.switch_to.window(parent)
-print(driver.title)
-
-
-# if we have multiple browser window then we will use looping instead of using variables to get title
+#
+# driver.switch_to.window(parent)
+# print(driver.title)
+#
+# # if we have multiple browser window then we will use looping instead of using variables to get title
 # for winidi in winids:
 #     driver.switch_to.window(winidi)
 #     print(driver.title)

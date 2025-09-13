@@ -22,39 +22,39 @@ print(len(checkboxes)) #7
 # 1) Approach 1
 # for i in range(len(checkboxes)):
 #     checkboxes[i].click()
-
-# 2) Approach 2
+#
+# # 2) Approach 2
 for check in checkboxes:
     check.click()
 time.sleep(3)
-
-
-# 3) Select multiple checkboxes by choice
-
+#
+#
+# # 3) Select multiple checkboxes by choice
+#
+# # for check in checkboxes:
+# #     we=check.get_attribute('id')
+# #     if we=='tuesday' or we=='thursday':
+# #         check.click()
+# # time.sleep(3)
+#
+# # 4) Select last two checkboxes
+#
+# # for i in range(len(checkboxes)-2, len(checkboxes)):
+# #     checkboxes[i].click()
+# # time.sleep(3)
+#
+# # (len(checkboxes)-2, len(checkboxes)) = 7-2, 7 = range(5,7) = 6,7
+#
+# # 5) Select first two checkboxes
+#
+# # for i in range(len(checkboxes)):
+# #     if i<2:
+# #         checkboxes[i].click()
+# # time.sleep(3)
+#
+# # 6) clearing all selected checkboxes
+#
 # for check in checkboxes:
-#     we=check.get_attribute('id')
-#     if we=='tuesday' or we=='thursday':
+#     if check.is_selected():
 #         check.click()
-# time.sleep(3)
-
-# 4) Select last two checkboxes
-
-# for i in range(len(checkboxes)-2, len(checkboxes)):
-#     checkboxes[i].click()
-# time.sleep(3)
-
-# (len(checkboxes)-2, len(checkboxes)) = 7-2, 7 = range(5,7) = 6,7
-
-# 5) Select first two checkboxes
-
-# for i in range(len(checkboxes)):
-#     if i<2:
-#         checkboxes[i].click()
-# time.sleep(3)
-
-# 6) clearing all selected checkboxes
-
-for check in checkboxes:
-    if check.is_selected():
-        check.click()
 time.sleep(3)

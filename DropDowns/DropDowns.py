@@ -12,8 +12,8 @@ dropdown=driver.find_element(By.XPATH,"//select[@id='country']")
 drp_country=Select(dropdown)
 
 texto=drp_country.select_by_visible_text('India')
-drp_country.select_by_value("AS")
-drp_country.select_by_index(12)
+# drp_country.select_by_value("AS")
+# drp_country.select_by_index(12)
 time.sleep(3)
 
 # capture all the options and print them

@@ -20,3 +20,5 @@ assert response.status_code==201
 
 getResponse=requests.get('https://gorest.co.in/public/v2/users'+'/'+str(response.json()['id']),headers=header)
 print(getResponse)
+
+

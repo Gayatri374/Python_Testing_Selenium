@@ -23,3 +23,5 @@ def load_user_data():
     with open(json_file_path) as json_file:
         data = json.load(json_file)
     return data
+
+
